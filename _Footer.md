@@ -1,1 +1,0 @@
-[API doc](https://github.com/dongrixinyu/JioNLP/wiki/Gadget-说明文档)
